@@ -1,7 +1,5 @@
 Welcome to the WebDev-Team-15 Prototype wiki!
 
-Welcome to the WebDev-Team-15 Prototype wiki!
-
 ***
 
 API - YouTube Data:
@@ -27,7 +25,7 @@ Details result:
 ***
 
 Example Queries and what to expect:
-    1. Query: Adele
-         Expect: A list of 10 videos related to the artist Adele
-    2. Query: Animals
-         Expect: A list of 10 videos related to the word animals
+    1.  Query: Adele
+         * Expect: A list of 10 videos related to the artist Adele
+   2. Query: Animals
+         * Expect: A list of 10 videos related to the word animals

@@ -26,6 +26,6 @@ Details result:
 
 Example Queries and what to expect:
     1.  Query: Adele
-         * Expect: A list of 10 videos related to the artist Adele
+         Expect: A list of 10 videos related to the artist Adele
    2. Query: Animals
-         * Expect: A list of 10 videos related to the word animals
+         Expect: A list of 10 videos related to the word animals
